@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Real-time weather dashboard to check weather conditions in any city.">
+    <title>WeatherNow | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="weather-container">
+
+        <header class="app-header">
+            <div class="logo">☀️</div>
+            <h1>WeatherNow</h1>
+            <p>Discover the weather around you.</p>
+        </header>
+
+        <section class="weather-card">
+
+            <form id="search-form" class="search-form">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                    aria-label="Enter city name"
+                    required
+                >
+                <button type="submit" id="search-btn">Search</button>
+            </form>
+
+            <div id="message" class="message" role="status" aria-live="polite"></div>
+
+            <div id="weather-content" hidden>
+
+                <div class="location-info">
+                    <h2 id="city-name">City Name</h2>
+                    <p id="country-name">Country</p>
+                    <p id="date-time">Date and Time</p>
+                </div>
+
+                <div class="current-weather">
+                    <div class="weather-icon" id="weather-icon">🌤️</div>
+                    <h2 id="temperature">--°C</h2>
+                    <p id="weather-description">Weather Condition</p>
+                    <p id="feels-like">Feels like --°C</p>
+                </div>
+
+                <div class="weather-details">
+
+                    <div class="detail-card">
+                        <span class="detail-icon">💧</span>
+                        <div>
+                            <p>Humidity</p>
+                            <h3 id="humidity">--%</h3>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-icon">💨</span>
+                        <div>
+                            <p>Wind Speed</p>
+                            <h3 id="wind-speed">-- km/h</h3>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-icon">🌡️</span>
+                        <div>
+                            <p>Min Temperature</p>
+                            <h3 id="min-temp">--°C</h3>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-icon">🔥</span>
+                        <div>
+                            <p>Max Temperature</p>
+                            <h3 id="max-temp">--°C</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div id="empty-state" class="empty-state">
+                <div>🌍</div>
+                <h3>Explore the Weather</h3>
+                <p>Enter a city name to discover its current weather.</p>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            Powered by Open-Meteo API | Weather information at your fingertips.
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
